@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frf-lab"
+version = "0.1.0"
+description = "Exact finite analogue of OOB prediction regions for functional-valued random forests"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["frf_lab"]
